@@ -1,122 +1,128 @@
-# M-A-Pair-Programming-Assignment-
-class income
- def__init__(self, source, amount, frequency):
-  self.source = source
-  self.amount = amount
-  self.frequency = frequency
+# Personal Budgeting & Expense Tracker
 
-# EXPENSE TRACKER
+**Created by Morgan Miller and Abigail DiPaola**
 
-# Create Expense class
-class Expense:
+## Project Overview
+This Python application helps users manage their personal finances by tracking income, expenses, and savings goals
 
-    def __init__(self, description, amount, category, date):
-        self.description = description
-        self.amount = amount
-        self.category = category
-        self.date = date
+## Features
+- Income tracking and calculations
+- Expense tracking and categorization
+- Savings goal management
+- Financial analysis using Pandas
+- Data visualization
 
-    # Display expense information
-    def show_expense(self):
-        print("Description:", self.description)
-        print("Amount: $", self.amount)
-        print("Category:", self.category)
-        print("Date:", self.date)
+## Python Concepts Used
+- Object-oriented programming
+- Classes and objects
+- Functions
+- Lists and data structures
+- Loops and conditional statements
+- Pandas DataFrames
 
-
-# Create a list to store expenses
-expenses = []
+## How to Run
+1. Open in Collab
+2. Run the code cells in order and follow the prompts
 
 
-# Function to add a new expense
-def add_expense():
+# **Example Prompt:** 
 
-    description = input("Enter expense description: ")
-    amount = float(input("Enter expense amount: $"))
-    category = input("Enter expense category: ")
-    date = input("Enter expense date: ")
+## Alex's Personal Budgeting & Expense Tracker
 
-    if amount > 0:
-        expense = Expense(description, amount, category, date)
-        expenses.append(expense)
-        print("Expense added successfully!")
+Income Tracker
 
-    else:
-        print("Expense amount must be greater than zero.")
+Income source: Coffee Shop
 
+Income amount: 500
 
-# Function to display all expenses
-def view_expenses():
+Income frequency: Weekly
 
-    if len(expenses) == 0:
-        print("No expenses have been recorded.")
+**Expense Tracker**
 
-    else:
-        for expense in expenses:
-            expense.show_expense()
-            print("--------------------")
+**Expense #1**
 
+Enter expense description: Uber
 
-# Function to calculate total expenses
-def calculate_total_expenses():
+Enter expense amount: 20
 
-    total = 0
+Enter expense category: Transportation
 
-    for expense in expenses:
-        total = total + expense.amount
+Enter expense date: 12/01/2026
 
-    return total
+**Expense #2**
 
+Enter expense description: Movie Tickets
 
-# Function to calculate spending by category
-def calculate_category_spending():
+Enter expense amount: 25
 
-    category_totals = {}
+Enter expense category: Entertainment
 
-    for expense in expenses:
+Enter expense date: 12/02/2026
 
-        if expense.category in category_totals:
-            category_totals[expense.category] = (
-                category_totals[expense.category] + expense.amount
-            )
+**Expense #3**
 
-        else:
-            category_totals[expense.category] = expense.amount
+Enter expense description: Groceries
 
-    print("\nSpending by Category:")
+Enter expense amount: 85
 
-    for category in category_totals:
-        print(category, ": $", category_totals[category])
+Enter expense category: Food
 
+Enter expense date: 12/02/2026
 
-# EXPENSE TRACKER MENU
+**Expense #4**
 
-while True:
+Enter expense description: Rent
 
-    print("\n===== EXPENSE TRACKER =====")
-    print("1. Add Expense")
-    print("2. View Expenses")
-    print("3. Calculate Total Expenses")
-    print("4. View Spending by Category")
-    print("5. Exit")
+Enter expense amount: 600
 
-    choice = input("Select a number: ")
+Enter expense category: Living Expenses
 
-    if choice == "1":
-        add_expense()
+Enter expense date: 12/01/2026
 
-    elif choice == "2":
-        view_expenses()
+**Expense #5**
 
-    elif choice == "3":
-        print("Total Expenses: $", calculate_total_expenses())
+Enter expense description: Shoes
 
-    elif choice == "4":
-        calculate_category_spending()
+Enter expense amount: 50
 
-    elif choice == "5":
-        print("Exiting Expense Tracker.")
-        break
+Enter expense category: Shopping
 
-    else:
-        print("Invalid selection. Please try again.")
+Enter expense date: 12/04/2026
+
+**Expense #6**
+
+Enter expense description: Haircut
+
+Enter expense amount: 30
+
+Enter expense category: Miscellaneous
+
+Enter expense date: 12/04/2026
+
+**Budget Tracker**
+
+Food: 300
+
+Transportation: 150
+
+Entertainment: 100
+
+Shopping: 200
+
+Living Expenses: 500
+
+Miscellaneous: 100
+
+**Savings Goals Tracker**
+
+Enter savings goal description: Spring Break Trip
+
+Enter target savings amount: 1000
+
+Enter current savings amount: 250
+
+Enter savings deadline: 03/01/2027
+
+Select a savings goal: 1
+
+Enter amount to add: 100
